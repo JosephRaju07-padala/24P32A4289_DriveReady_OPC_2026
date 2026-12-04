@@ -1,0 +1,7 @@
+order_id,deducted_at,items
+ORD-97F19BEE,2026-12-03T11:50:00,"[{""product_id"": ""P-001"", ""deducted"": 2, ""remaining"": 6}]"
+ORD-D1166530,2026-12-03T12:01:11,"[{""product_id"": ""P-002"", ""deducted"": 1, ""remaining"": 19}]"
+ORD-53D02262,2026-12-03T12:11:50,"[{""product_id"": ""P-001"", ""deducted"": 1, ""remaining"": 5}]"
+ORD-F1E5B037,2026-12-03T12:22:27,"[{""product_id"": ""P-002"", ""deducted"": 1, ""remaining"": 18}]"
+ORD-3785012B,2026-12-03T13:46:53,"[{""product_id"": ""P-002"", ""deducted"": 1, ""remaining"": 17}]"
+ORD-2FF921C4,2026-12-03T15:25:49,"[{""product_id"": ""P-001"", ""deducted"": 1, ""remaining"": 4}]"

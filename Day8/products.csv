@@ -1,0 +1,4 @@
+product_id,product_name,category,brand,size,thickness,density,price,description,demo_record
+P-001,Demo Foam Mattress,Mattress,DEMO BRAND,Double,6 inch,Not specified,8500,Sample mattress record,DEMO ONLY
+P-002,Demo Pillow,Pillow,DEMO BRAND,Standard,Not specified,Not specified,500,Sample pillow record,DEMO ONLY
+P-003,Demo Foam Sheet,Foam Sheet,DEMO BRAND,Single,4 inch,Not specified,3500,Sample foam sheet record,DEMO ONLY

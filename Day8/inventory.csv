@@ -1,0 +1,4 @@
+product_id,available_quantity,reorder_level,demo_record
+P-001,4,3,DEMO ONLY
+P-002,17,5,DEMO ONLY
+P-003,2,3,DEMO ONLY
